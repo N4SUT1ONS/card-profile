@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: black;
+    margin: 0%;
+    padding: 0%;
+    background-color: #7a7a7a;
+}
+
+header {
+    background-color: black;
+    color: azure;
+    padding: 0%;
+    text-align: center;
+
+}
+
+header a {
+    color: aliceblue;
+    text-decoration: none;
+    padding: 150px;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: rgb(234, 0, 255);
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border: 1px #ddd;
+}
+
+.profile-section {
+    text-align: center;
+}
+
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: px solid #333;
+    margin-top: 10px;
+}
+
+h1,
+h2,
+h3 {
+    color: rgba(0, 0, 0, 0.986);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: rgb(255, 255, 255);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input,textarea{
+    width: 50px;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 4px;
+}
+
+button{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #80ffa0;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    margin-top: 20px;
+}
+
+
